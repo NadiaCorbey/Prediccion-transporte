@@ -1,0 +1,35 @@
+{
+  "modelo_A": {
+    "features": [
+      "dist_entre_m",
+      "hora_sin",
+      "hora_cos",
+      "dia_sin",
+      "dia_cos",
+      "es_finde",
+      "tramo_seg_lag1",
+      "dist_entre_m_lag1"
+    ],
+    "target": "tramo_seg",
+    "window": 3,
+    "tramo_seg_rango": [
+      1,
+      3600
+    ]
+  },
+  "modelo_B": {
+    "features": [
+      "hora_sin",
+      "hora_cos",
+      "dia_sin",
+      "dia_cos",
+      "es_finde",
+      "n_valid_lag1",
+      "n_valid_lag2",
+      "n_valid_lag24",
+      "n_visitas_lag1"
+    ],
+    "target": "n_valid",
+    "window": 6
+  }
+}
